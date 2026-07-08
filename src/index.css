@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: #74C69D;
+  color: #0F2A1F;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #40916C;
+  border-radius: 999px;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-leaf-600 px-6 py-3 font-semibold text-cream shadow-soft transition-colors hover:bg-leaf-700 dark:bg-leaf-500 dark:hover:bg-leaf-400 dark:text-charcoal-900;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-leaf-600 px-6 py-3 font-semibold text-leaf-700 transition-colors hover:bg-leaf-50 dark:border-leaf-400 dark:text-leaf-400 dark:hover:bg-leaf-900/40;
+  }
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-citrus-500 px-6 py-3 font-semibold text-charcoal-900 shadow-soft transition-colors hover:bg-citrus-600;
+  }
+  .card {
+    @apply rounded-card bg-paper dark:bg-charcoal-800 shadow-card border border-black/5 dark:border-white/5;
+  }
+  .input {
+    @apply w-full rounded-xl border border-black/10 dark:border-white/10 bg-paper dark:bg-charcoal-800 px-4 py-2.5 text-sm outline-none transition focus:border-leaf-500 focus:ring-2 focus:ring-leaf-500/30;
+  }
+  .section-label {
+    @apply inline-flex items-center gap-2 rounded-full bg-leaf-50 dark:bg-leaf-900/40 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-leaf-700 dark:text-leaf-400;
+  }
+  .price-tag {
+    @apply relative inline-flex items-center rounded-tag bg-leaf-700 px-2.5 py-1 text-sm font-bold text-cream;
+  }
+}
